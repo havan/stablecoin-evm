@@ -1,0 +1,15 @@
+{
+  "SignatureChecker": {
+    "contractAddress": "0x60789b32d3C5d28d22D9E42612a979f35b342B2A",
+    "contractCreationTxHash": "0x63388099e8fff0870aff606711cc5f16ac71324e4cdbfdb0efb48c1c6e4d0f28"
+  },
+  "FiatTokenV2_2": {
+    "contractAddress": "0x9Fb3E3Cd0537A43D44775b8Fc4d8dD7807F794Ac",
+    "contractCreationTxHash": "0xb740b4f792bcbb6b87e7a3e7dd2003fd0da6de9be0d6542302ed38d4e4cbaf8d"
+  },
+  "FiatTokenProxy": {
+    "contractAddress": "0x55406F3eDC2DE6B1C5E6c8235699287551422E92",
+    "contractCreationTxHash": "0x5a8dd660db766ffa42bdbd8551f8078a76c395bc51f07c76b85c57a0a3a9eae9"
+  },
+  "rpcUrl": "https://columbus.camino.network/ext/bc/C/rpc"
+}
